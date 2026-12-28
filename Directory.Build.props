@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <Authors>Voland007</Authors>
+    <Copyright>Copyright (C) 2026 Voland007</Copyright>
+    <PackageLicenseExpression>GPL-3.0-or-later</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)LICENSE;$(MSBuildThisFileDirectory)NOTICE.md"
+          Link="%(Filename)%(Extension)"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest"
+          Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>

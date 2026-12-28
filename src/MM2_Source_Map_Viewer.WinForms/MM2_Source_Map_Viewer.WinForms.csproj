@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>MM2_Source_Map_Viewer</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\MM2_Source_Map_Viewer.Core\MM2_Source_Map_Viewer.Core.csproj" />
+    <ProjectReference Include="..\..\..\MM2_Decoder\MM2_Decoder.csproj" />
+  </ItemGroup>
+</Project>

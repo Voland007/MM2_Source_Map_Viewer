@@ -1,0 +1,18 @@
+name: Предложить улучшение
+description: Идея для просмотра карт, экспорта или документации.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Какую задачу вы хотите решить
+      placeholder: Например, я часто экспортирую одну и ту же группу карт…
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Как это должно работать
+      description: Опишите желаемый результат. Не прикладывайте игровые файлы, сохранения и данные о вашем компьютере.
+    validations:
+      required: true

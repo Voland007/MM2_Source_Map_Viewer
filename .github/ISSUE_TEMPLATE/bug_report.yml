@@ -1,0 +1,29 @@
+name: Сообщить об ошибке
+description: Проблема при открытии игры, просмотре карты, экспорте PNG или сборке.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Сообщение будет открытым. Скройте личные пути в тексте ошибки и поле «Каталог» на снимках экрана. Не прикладывайте файлы игры и сохранения.
+  - type: input
+    id: environment
+    attributes:
+      label: Версии программы, Windows и игры
+      description: Укажите версию просмотрщика или коммит, если они известны.
+      placeholder: Windows 11, Might and Magic II для DOS из GOG
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести ошибку
+      description: Для ошибки на карте укажите локацию и клетку. Для экспорта укажите размер и содержимое сетки.
+      placeholder: Открываю C-3 (карта № 14), выбираю масштаб ×3, навожу курсор на клетку (8, 6)…
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что вы ожидали и что произошло
+      description: Если появилось сообщение об ошибке, приведите его текст без личных данных.
+    validations:
+      required: true
